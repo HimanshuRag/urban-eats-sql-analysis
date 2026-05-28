@@ -28,8 +28,8 @@ The goal of this analysis was to identify high-value customers, popular regions,
 ## 📈 Key Insights
 
 ### 💰 Revenue Trends
-- Total revenue: **₹6.06L (6 months)**  
-- Average monthly revenue: **~₹1L**  
+- Total revenue: **6.06L ILS (6 months)**  
+- Average monthly revenue: **~1L ILS**  
 - Slight increase in February and April, with a dip in March → possible seasonal trend  
 
 ---
