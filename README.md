@@ -95,3 +95,5 @@ The goal of this analysis was to identify high-value customers, popular regions,
 
 - SQL Queries  
 - Dataset 
+- ER Diagram (PDF)  
+- schema.sql (table definitions) 
